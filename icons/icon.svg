@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f59e0b"/>
+      <stop offset="50%" stop-color="#fbbf24"/>
+      <stop offset="100%" stop-color="#b45309"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="#09090b"/>
+  <circle cx="256" cy="256" r="196" fill="none" stroke="url(#gold)" stroke-width="10" stroke-dasharray="14 10"/>
+  <circle cx="256" cy="256" r="168" fill="#121216" stroke="url(#gold)" stroke-width="4"/>
+  <g fill="url(#gold)">
+    <polygon points="256,64 261,78 276,78 264,87 268,101 256,92 244,101 248,87 236,78 251,78"/>
+    <polygon points="184,84 188,95 200,95 190,102 194,113 184,106 174,113 178,102 168,95 180,95"/>
+    <polygon points="328,84 332,95 344,95 334,102 338,113 328,106 318,113 322,102 312,95 324,95"/>
+    <polygon points="126,132 129,141 139,141 131,147 134,156 126,150 118,156 121,147 113,141 123,141"/>
+    <polygon points="386,132 389,141 399,141 391,147 394,156 386,150 378,156 381,147 373,141 383,141"/>
+  </g>
+  <text x="256" y="292" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-weight="900" font-size="118" letter-spacing="6" fill="#ffffff">COB</text>
+  <text x="256" y="346" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-weight="700" font-size="22" letter-spacing="8" fill="url(#gold)">5 STAR</text>
+</svg>
